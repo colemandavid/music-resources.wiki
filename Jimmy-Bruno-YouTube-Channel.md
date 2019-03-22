@@ -1,3 +1,5 @@
+# Overview
+Jimmy's YouTube channel is [here](https://www.youtube.com/channel/UCOyTeEI-60aO5SUJK1WbSyg)
 ## 3/12/2019
 
 [Link](https://www.youtube.com/watch?v=H1tIPKULrv0)
